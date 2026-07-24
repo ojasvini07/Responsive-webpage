@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <style>
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        
+        body {
+            background-color: #f4f4f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 30px 20px;
+        }
+
+        
+        form {
+            background-color: #e9d5ff; 
+            padding: 30px 35px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            width: 100%;
+            max-width: 440px;
+        }
+
+        
+        label, .group-title {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            color: #4c1d95; 
+        }
+
+        .group-title {
+            margin-top: 14px;
+            margin-bottom: 8px;
+        }
+
+        
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px 14px;
+            margin-bottom: 16px;
+            background-color: #ffffff;
+            border: 1px solid #ddd6fe;
+            border-radius: 8px; 
+            font-size: 0.92rem;
+            color: #334155;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #a855f7;
+            box-shadow: 0 0 0 3px rgba(168, 85, 247, 0.25);
+        }
+
+        
+        input[type="file"] {
+            width: 100%;
+            padding: 8px 10px;
+            margin-bottom: 16px;
+            background-color: #ffffff;
+            border: 1px solid #ddd6fe;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: #4c1d95;
+            cursor: pointer;
+        }
+
+        
+        textarea {
+            resize: vertical;
+            border-radius: 8px;
+        }
+
+       
+        .inline-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-weight: normal;
+            font-size: 0.9rem;
+            margin-right: 14px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            color: #5b21b6;
+        }
+
+        .checkbox-group label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: normal;
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            cursor: pointer;
+            color: #5b21b6;
+        }
+
+        
+        .button-group {
+            display: flex;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            flex: 1;
+            padding: 11px;
+            border: none;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: opacity 0.2s ease, background-color 0.2s ease;
+        }
+
+        
+        input[type="submit"] {
+            background-color: #9333ea;
+            color: #ffffff;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #7e22ce;
+        }
+
+        
+        input[type="reset"] {
+            background-color: #f8fafc;
+            color: #475569;
+        }
+
+        input[type="reset"]:hover {
+            background-color: #f1f5f9;
+        }
+    </style>
+</head>
+<body>
+
+    <form action="submit1.html">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="John Doe">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="john@example.com">
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+
+        <p class="group-title">Gender:</p>
+        <label class="inline-label"><input name="gender" type="radio" value="male"> Male</label>
+        <label class="inline-label"><input name="gender" type="radio" value="female"> Female</label>
+        <label class="inline-label"><input name="gender" type="radio" value="others"> Others</label>
+
+        <p class="group-title">Hobbies:</p>
+        <div class="checkbox-group">
+            <label><input name="hobbies" type="checkbox" value="reading"> Reading</label>
+            <label><input name="hobbies" type="checkbox" value="travelling"> Travelling</label>
+            <label><input name="hobbies" type="checkbox" value="coding"> Coding</label>
+            <label><input name="hobbies" type="checkbox" value="cooking"> Cooking</label>
+        </div>
+
+        <label for="country" class="group-title">Country:</label>
+        <select name="country" id="country">
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="japan">Japan</option>
+            <option value="china">China</option>
+            <option value="russia">Russia</option>
+            <option value="sk">South Korea</option>
+        </select>
+
+        <label for="profile_pic">Profile Picture:</label>
+        <input type="file" id="profile_pic" name="profile_pic">
+
+        <label for="about">About yourself:</label>
+        <textarea name="aboutyourself" id="about" cols="30" rows="4"></textarea>
+
+        <label class="inline-label">
+            <input name="terms" type="checkbox" value="agreed">
+            I agree to the terms and conditions
+        </label>
+
+        <div class="button-group">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+    </form>
+
+</body>
+</html>
