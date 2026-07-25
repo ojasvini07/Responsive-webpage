@@ -6,7 +6,7 @@ A clean, modern, and fully responsive user registration form built using standar
 
 ## ✨ Features
 
-- **Responsive Design:** Fits seamlessly on mobile, tablet, and desktop screens.
+- **Responsive Layout:** Tailored design for Desktop, Tablet (600px–1024px), and Mobile views.
 - **Modern UI:** Styled with a soft pastel purple color palette and clean typography.
 - **Form Controls:** Includes various input types (text, email, password, radio buttons, checkboxes, file upload, dropdown select, and text area).
 - **User-Friendly Layout:** Styled input focus states and custom action buttons.
