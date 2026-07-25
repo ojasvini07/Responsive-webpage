@@ -1,6 +1,6 @@
 # 📝 Responsive Registration Form
 
-A clean, modern, and fully responsive user registration form built using standard HTML5 and CSS3. Designed with a soft pastel theme and optimized for both desktop,tablet and mobile devices.
+A clean, modern, and fully responsive user registration form built using standard HTML5 and CSS3. Designed with a soft pastel theme and optimized for both Desktop,Tablet and Mobile devices.
 
 ---
 
