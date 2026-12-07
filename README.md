@@ -1,36 +1,34 @@
-# ⚡ Modern Responsive Registration Form
+# 📝 Responsive Registration Form
 
-A sleek, modern, and fully responsive user registration form designed with pure **HTML5** and **CSS3**. Built with a focus on polished UI, smooth micro-interactions, and accessibility across all screen sizes.
+A clean, responsive user registration form built with semantic HTML5 and modern CSS3, styled in an emerald and teal palette with a dedicated submission confirmation page.
 
----
+## 🌐 Live Demo
 
-## 🌟 Key Features
-
-* **🎨 Obsidian & Amethyst Theme:** Designed with a dark obsidian background (`#0b0f19`) paired with glowing electric purple accents (`#a855f7`) for a high-end, modern aesthetic.
-* **✨ Smooth Micro-Interactions:** Custom focus states using CSS keyframe animations (`purplePulseGlow`) that provide a responsive, glowing focus ring on input fields.
-* **📐 Zero-Jitter Layouts:** Built using `transform: scale()` for input focus effects, preventing layout shifts ("popping") during user interactions.
-* **📱 Fully Responsive Design:** 
-  * **Mobile:** Compact, single-column layout for easy scrolling.
-  * **Tablet:** Optimized multi-column layout via CSS Media Queries.
-  * **Desktop:** Clean 2-column split layout with structured preference sections.
-* **⚡ Pure Web Code:** 100% framework-free (no Bootstrap, Tailwind, or JavaScript required).
+👉 **[View Live Demo](https://ojasvini07.github.io/Responsive-webpage/)**
 
 ---
 
-## 🛠️ Built With
+## 🛠️ Technologies Used
 
-* **HTML5:** Semantic form structure, custom inputs, radio groups, checkboxes, and select dropdowns.
-* **CSS3:** Flexbox, CSS Grid, Media Queries, `@keyframes` animations, and CSS variables for smooth color transitions.
-
----
-
-## 🚀 Live Demo Structure
-
-The project includes a seamless form completion workflow:
-1. `index.html` — Main registration interface with interactive input fields.
-2. `submit1.html` — Custom thank-you page target upon form submission.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ---
 
+## ✨ Features
 
+* **Responsive Multi-Device Layout:** Adapts seamlessly across mobile (single-column), tablet (`600px–1024px` two-column grid), and desktop (`1025px+` expanded grid) screens.
+* **Complete Input Controls:** Includes text, email, password, country dropdown (`<select>`), gender radio buttons, hobby checkboxes, profile picture file upload, bio `<textarea>`, and terms agreement.
+* **Interactive Focus & Hover States:** Smooth transitions with teal focus rings and button hover feedback.
+* **Two-Page Submission Flow:** Redirects cleanly from `index.html` to a styled confirmation card (`submit.html`) upon submission, alongside a functional Reset button.
+* **Modular File Structure:** Separates markup (`index.html`, `submit.html`) from styling (`style.css`) for easy maintenance.
 
+---
+
+## 📁 Project Structure
+
+```text
+├── index.html    # Main registration form
+├── submit.html   # Confirmation page after submission
+├── style.css     # Shared responsive styles and emerald/teal theme
+└── README.md     # Project documentation
